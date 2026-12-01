@@ -1,1 +1,1 @@
-<script src="index.js"></script>
+<div><script src="index.js"></script></div>
